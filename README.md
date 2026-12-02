@@ -317,7 +317,7 @@ GitHub: [ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/P
 [Edit Product-2](url)
 
 #Min price
-[Min Price](url)
+[Min Price](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Minprice.png?raw=true)
 
 #Stock Output
 [Stock Output](url)
