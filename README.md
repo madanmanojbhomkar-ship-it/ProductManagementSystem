@@ -295,31 +295,32 @@ GitHub: [ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/P
 
 
 #Add product-2
-[Add product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Addpd-2.png?raw=true)
+![Add product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Addpd-2.png?raw=true)
 
 
 #Category 
-[Category](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Category.png?raw=true)
+![Category](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Category.png?raw=true)
 
 
 #Delete product-1
-[Delete Product-1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Deletepd-1.png?raw=true)
+![Delete Product-1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Deletepd-1.png?raw=true)
 
 
 # Delete Product-2
-[Delete Product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Deletepd-2.png?raw=true)
+![Delete Product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Deletepd-2.png?raw=true)
+
 #Edit  product -1
-[Edit Product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Editpd-1.png?raw=true)
+![Edit Product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Editpd-1.png?raw=true)
 
 
 #Edit product -2
-[Edit Product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Editpd-2.png?raw=true)
+![Edit Product-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Editpd-2.png?raw=true)
 
 #Min price
-[Min Price](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Minprice.png?raw=true)
+![Min Price](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/Minprice.png?raw=true)
 
 #Stock Output
-[Stock Output](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/stockoutput.png?raw=true)
+![Stock Output](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/stockoutput.png?raw=true)
 
 
 
