@@ -286,7 +286,7 @@ GitHub: [ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/P
 
 
 #images
-[ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/ProductManagementSystem.png?raw=true)
+![ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/ProductManagementSystem.png?raw=true)
 
 [AddProduct](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-ADDPRODUCT.png?raw=true)
 
