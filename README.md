@@ -291,7 +291,7 @@ GitHub: [ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/P
 ![ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/ProductManagementSystem.png?raw=true)
 
 #ADD Product
-[Add Product-1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/AddPd-1.png?raw=true)
+![Add Product-1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/AddPd-1.png?raw=true)
 
 
 #Add product-2
