@@ -4,6 +4,18 @@ DEPLOY LINK
 productmanagementsystem-production-fbc95016.up.railway.app
  Product Management System — Laptop Inventory
 
+
+## Live Demo
+
+🌐 **[Click Here to Open Product Management System](https://productmanagementsystem-production-fbc95016.up.railway.app)**
+
+A full-stack Laptop Product Management System deployed using Railway, Spring Boot and MySQL.
+
+
+
+
+ 
+
 # Product Management System
 
 ## Project Overview
