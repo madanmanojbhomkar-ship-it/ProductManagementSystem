@@ -1,5 +1,7 @@
 # ProductManagementSystem
 
+DEPLOY LINK
+productmanagementsystem-production-fbc95016.up.railway.app
  Product Management System — Laptop Inventory
 
 A full-stack **Product Management System** for managing a laptop inventory through a responsive web dashboard. The frontend uses **HTML, CSS, Bootstrap, and vanilla JavaScript**, the backend exposes **Spring Boot REST APIs**, and **MySQL** stores product details.
