@@ -290,27 +290,28 @@ GitHub: [ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/P
 #images
 ![ProductManagementSystem](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/ProductManagementSystem.png?raw=true)
 
-![AddProduct](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-ADDPRODUCT.png?raw=true)
-
-![UpdateProduct1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-UPDATEPRODUCT-1.png?raw=true)
-
-![UpdateProduct2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-UDATEPRODUCT-2.png?raw=true)
-
-![Stock](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-UDATEPRODUCT-2.png?raw=true)
+#ADD Product-1
 
 
-![Report](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-STOCK.png?raw=true)
+#Add product-2
 
-![MinPrice](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-REPORT.png?raw=true)
 
-![Categoryoutput-1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-MINPRICE.png?raw=true)
+#Category 
 
-![Categoryoutput-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-CATEGORY-1.png?raw=true)
 
-![Deleteoutput-1](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-CATEGORY-1.png?raw=true)
+#Delete product-1
 
-![DeleteOutput-2](https://github.com/madanmanojbhomkar-ship-it/ProductManagementSystem/blob/main/PD-DELETEPD-1.png?raw=true)
 
+# Delete Product-2
+
+#Edit  product -1
+
+
+#Edit product -2
+
+#Min price
+
+#Stock Output
 
 
 
